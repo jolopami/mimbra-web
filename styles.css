@@ -624,3 +624,34 @@ footer a { color: var(--forest-800); font-weight: 800; text-decoration: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* The public buying guides use the same print-like palette as the home page. */
+:root{--doc-paper:#f8f6ef;--doc-green:#204837;--doc-ink:#172e25;--doc-muted:#465a50;--doc-line:#c1c8b7;--doc-copper:#924a2e;--doc-serif:"Iowan Old Style",Palatino,"Book Antiqua",Georgia,serif}
+body{background:var(--doc-paper);color:var(--doc-ink)}
+.site-header{position:static;width:min(76rem,calc(100% - 3rem));margin:0 auto;padding:1rem 0;border:0;border-bottom:1px solid var(--doc-line);border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none}
+.site-header .brand strong{font-family:var(--doc-serif);color:var(--doc-ink);font-size:1.55rem}
+.site-header .brand img,footer img{width:37px;height:37px;border-radius:8px;box-shadow:none}
+.site-header .back-link,footer .footer-links a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .15rem;color:var(--doc-green);text-decoration:underline;text-underline-offset:.2em}
+.site-header a:focus-visible,main a:focus-visible,footer a:focus-visible{outline:2px solid var(--doc-copper);outline-offset:3px}
+main [id]{scroll-margin-top:1rem}
+.legal-content,.guide-hero,.guide-content,.guide-index{width:min(calc(100% - 3rem),72ch);margin:clamp(2rem,4vw,4rem) auto;padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+.guide-hero{margin-bottom:1.5rem}
+.legal-content h1,.guide-hero h1,.guide-content h2,.guide-index h2,.guide-index h3{font-family:var(--doc-serif);color:var(--doc-ink);font-weight:500;line-height:1.08;overflow-wrap:normal}
+.legal-content h1,.guide-hero h1{font-size:clamp(2.15rem,4.7vw,4rem);max-width:22ch;letter-spacing:-.036em}
+.legal-content h2,.guide-content h2,.guide-index h2{font-family:var(--doc-serif);font-size:clamp(1.6rem,2.7vw,2.15rem);font-weight:550;letter-spacing:-.023em;color:var(--doc-ink);margin:1.65rem 0 .45rem}
+.guide-hero .guide-intro,.legal-intro{font-size:clamp(1.02rem,1.9vw,1.18rem);max-width:65ch;color:var(--doc-muted)}
+.legal-content p,.legal-content li,.guide-content p,.guide-content li,.guide-grid p{color:var(--doc-muted)}
+.eyebrow,.guide-tag{color:var(--doc-copper)}
+.guide-meta{gap:.5rem 1rem;margin-top:1rem}
+.guide-index .guide-grid{display:block;border-top:1px solid var(--doc-line)}
+.guide-index .guide-grid article{min-height:0;padding:1rem 0;border:0;border-bottom:1px solid var(--doc-line);border-radius:0;background:none;box-shadow:none}
+.guide-index .guide-grid h3{font-size:clamp(1.35rem,2vw,1.75rem);margin:.2rem 0 .3rem}
+.guide-index .guide-grid h3 a{display:inline-flex;min-height:44px;align-items:center;color:var(--doc-ink);text-decoration:underline;text-underline-offset:.18em}
+.guide-index .guide-grid p{margin:0}
+.guide-content .guide-callout,.guide-content .guide-next,.legal-content .checksum,.legal-content .command{background:#eeeee3;border:0;border-left:3px solid var(--doc-line);border-radius:0;box-shadow:none;padding:.75rem 1rem}
+.guide-content .guide-next-links,.help-jumps{display:flex;flex-wrap:wrap;gap:.25rem 1.15rem}
+.guide-content .guide-next-links a,.help-jumps a{display:inline-flex;min-height:44px;align-items:center;text-underline-offset:.15em}
+.legal-content .command{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;color:var(--doc-ink)}
+footer{width:min(76rem,calc(100% - 3rem));margin:4rem auto 0;padding:1rem 0;border-top:1px solid var(--doc-line);color:var(--doc-ink);background:none;box-shadow:none}
+footer .footer-links{gap:.1rem .75rem;flex-wrap:wrap}
+@media(max-width:40rem){.site-header,footer{width:calc(100% - 2rem)}.legal-content,.guide-hero,.guide-content,.guide-index{width:calc(100% - 2rem);padding:0}.site-header{gap:.15rem .75rem;flex-wrap:wrap}.site-header .brand small,footer div span{font-size:.77rem}.legal-content .checksum{font-size:.88rem}}
